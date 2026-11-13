@@ -25,17 +25,24 @@ SUPPORTED_IMAGE_MODELS = [
     "krea/krea-2-large",
     "qwen/qwen-image-3",
     "qwen/qwen-image-3-pro",
+    "x-ai/grok-imagine-image-2.0",
+    "openai/gpt-image-2.5-flare",
+    "openai/gpt-image-2.5-sunburst",
+    "openai/gpt-image-2.6-flare",
+    "openai/gpt-image-2.6-sunburst",
 ]
 
 MODEL_MODALITIES = {
     "recraft/recraft-v4.1-pro-vector": ["image"],
     "recraft/recraft-v4.1-vector": ["image"],
+    "x-ai/grok-imagine-image-2.0": ["image"],
 }
 
 MODALITIES_SUPPORTED_PREFIXES = ("google/", "openai/")
 TEXT_ONLY_STRING_CONTENT_MODELS = {
     "recraft/recraft-v4.1-pro-vector",
     "recraft/recraft-v4.1-vector",
+    "x-ai/grok-imagine-image-2.0",
 }
 
 # chat/completions ではなく専用の /api/v1/images エンドポイントを使うモデル
@@ -44,6 +51,10 @@ IMAGES_API_MODELS = {
     "krea/krea-2-large",
     "qwen/qwen-image-3",
     "qwen/qwen-image-3-pro",
+    "openai/gpt-image-2.5-flare",
+    "openai/gpt-image-2.5-sunburst",
+    "openai/gpt-image-2.6-flare",
+    "openai/gpt-image-2.6-sunburst",
 }
 
 
